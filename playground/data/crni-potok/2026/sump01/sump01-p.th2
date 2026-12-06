@@ -588,6 +588,14 @@ endscrap
 
 scrap sump01-1p -projection plan -scale [7.87402 1 m]
 
+point 122.8439 -403.1173 label -align r -scale l -text "Jakov rov / Jaka's Passage"
+
+point -143.2917 810.916 label -align r -scale l -text "Oči / The  Eyes"
+
+point -134.4485 45.0377 label -align r -scale l -text "Javorjev list / Maple Leaf"
+
+point -271.8743 -245.0834 label -align r -scale l -text "Vertikala / Vertical Shaft"
+
 point 60.5013 1080.7006 section -scrap sump01-18cs
 
 line section -direction end

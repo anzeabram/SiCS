@@ -525,6 +525,8 @@ endscrap
 
 scrap dry01-1e -projection extended -scale [7.87402 1 m]
 
+point -14.4397 -39.2836 label -align r -scale l -text [4. sifon / Sump 4]
+
 line border -id 523769aaff5b4c21868128eb21ec8fc3 -close on -visibility off
   -27.6815 -65.5252
   15.6505 -65.5252

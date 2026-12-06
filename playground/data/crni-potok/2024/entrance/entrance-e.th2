@@ -6,6 +6,8 @@ encoding  utf-8
 
 scrap entrance-1e -projection extended -scale [7.87402 1 m]
 
+point -76.7508 38.1842 label -align r -scale l -text "Vhod / Entrance"
+
 line border -id 3cb78c25f36f4ab89a3a9f884ca429b9 -close on -visibility off
   57.9997 -7.8219
   19.4095 -7.8219

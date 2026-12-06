@@ -13,7 +13,7 @@ legend-columns 1
 map-header-bg on
 north true
 
-map-header 9 30 e # This probably needs a better way to handle positioning
+map-header 8 30 e # This probably needs a better way to handle positioning
 
 # Scale
 # scale 1 200
