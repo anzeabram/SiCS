@@ -18,10 +18,10 @@ layout plan
   cs epsg:3912
   grid-origin 0 0 510 m
 
-  symbol-hide line survey
-  symbol-hide point station
+  # symbol-hide line survey
+  # symbol-hide point station
 
-  # debug on
+  debug on
 endlayout
 
 layout extended
@@ -36,10 +36,10 @@ layout extended
   cs epsg:3912
   grid-origin 0 0 510 m
 
-  symbol-hide line survey
-  symbol-hide point station
+  # symbol-hide line survey
+  # symbol-hide point station
 
-  # debug on
+  debug on
 endlayout
 
 select m-all-p@crni-potok
